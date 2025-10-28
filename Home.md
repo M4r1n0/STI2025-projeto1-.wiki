@@ -71,6 +71,7 @@ Links de referencia
 [1]: https:google.com
 [Markdown Guide]: https://www.markdownguide.org
 
+[link para outra pagina](sintaxe-extendida.md)
 ## Imagens
 
 Imagens são como links, só com um ponto de exclamação no inicio 
@@ -92,3 +93,13 @@ bloco de código
 n = input("Qual o numero ")´
 y= 2*n
 print(y)
+```
+
+---
+
+## Citações 
+
+>TO or not to be ?
+>
+>That is the question !
+>> subscrição
