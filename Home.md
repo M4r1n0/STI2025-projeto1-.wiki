@@ -8,3 +8,17 @@
 
 # Paragrafo
 Adicionei um paragrafo
+
+Deixar uma linha em branco para separar 
+
+isto
+é 
+uma
+frase 
+que 
+vai 
+aparecer
+toda
+numa 
+linha
+
